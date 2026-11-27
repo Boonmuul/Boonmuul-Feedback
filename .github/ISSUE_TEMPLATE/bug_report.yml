@@ -7,9 +7,9 @@ body:
       value: |
         **Public issue / Issue publique**
 
-        This report and your answers will be visible to everyone. Do not include personal data or attach STL, 3MF, or G-code files. Screenshots are acceptable only after removing personal information and unrelated project details. For confidential diagnostics, use the private channel provided by the Boonmuul team.
+        This report and your answers will be visible to everyone. Do not include personal data or attach STL, 3MF, or G-code files. Screenshots are acceptable only after removing personal information and unrelated project details. The optional Boonmuul report ZIP may include the app version, Windows version, CPU, RAM, GPU, selected backend, language, and a screenshot. Review it before attaching it. For confidential diagnostics, use the private channel provided by the Boonmuul team.
 
-        Ce signalement et vos réponses seront visibles par tous. N'incluez aucune donnée personnelle et ne joignez aucun fichier STL, 3MF ou G-code. Les captures d'écran sont acceptées uniquement après suppression des informations personnelles et des détails de projet sans rapport. Pour un diagnostic confidentiel, utilisez le canal privé communiqué par l'équipe Boonmuul.
+        Ce signalement et vos réponses seront visibles par tous. N'incluez aucune donnée personnelle et ne joignez aucun fichier STL, 3MF ou G-code. Les captures d'écran sont acceptées uniquement après suppression des informations personnelles et des détails de projet sans rapport. Le ZIP facultatif du rapport Boonmuul peut inclure la version du logiciel, de Windows, le processeur, la mémoire, le GPU, le backend sélectionné, la langue et une capture. Vérifiez-le avant de le joindre. Pour un diagnostic confidentiel, utilisez le canal privé communiqué par l'équipe Boonmuul.
 
   - type: input
     id: app_version
@@ -86,15 +86,15 @@ body:
     id: attachments
     attributes:
       label: "Attach sanitized files / Joindre des fichiers expurgés"
-      description: "Optional: screenshots or diagnostic text only (.png, .jpg, .jpeg, .webp, .log, .txt, .json). Public issues make uploaded files visible to everyone. Remove names, email addresses, file paths, tokens, model details, and other personal or confidential data. Never attach STL, 3MF, G-code, executable files, or archives. / Facultatif : captures d'écran ou diagnostics texte uniquement (.png, .jpg, .jpeg, .webp, .log, .txt, .json). Les fichiers joints à une Issue publique seront visibles de tous. Supprimez noms, adresses e-mail, chemins de fichiers, clés d'accès, détails de modèles et toute donnée personnelle ou confidentielle. Ne joignez jamais de STL, 3MF, G-code, exécutable ou archive."
+      description: "Optional: attach the official Boonmuul report ZIP, or sanitized screenshots/diagnostic text (.png, .jpg, .jpeg, .webp, .log, .txt, .json). The report may expose app/Windows versions, CPU, RAM, GPU, backend, language, and its screenshot. Uploaded files are public. Review and redact them first. Never attach STL, 3MF, G-code, executables, or unrelated archives. / Facultatif : joignez le ZIP officiel du rapport Boonmuul, ou des captures/diagnostics texte expurgés (.png, .jpg, .jpeg, .webp, .log, .txt, .json). Le rapport peut révéler les versions de Boonmuul et Windows, le CPU, la RAM, le GPU, le backend, la langue et sa capture. Les fichiers joints sont publics. Vérifiez-les et expurgez-les avant l'envoi. Ne joignez jamais de STL, 3MF, G-code, exécutable ni archive sans rapport."
     validations:
       required: false
-      accept: ".png,.jpg,.jpeg,.webp,.log,.txt,.json"
+      accept: ".png,.jpg,.jpeg,.webp,.log,.txt,.json,.zip"
 
   - type: checkboxes
     id: privacy_confirmation
     attributes:
       label: "Privacy check / Vérification de confidentialité"
       options:
-        - label: "I have not included personal data or attached STL, 3MF, or G-code files. / Je n'ai inclus aucune donnée personnelle et n'ai joint aucun fichier STL, 3MF ou G-code."
+        - label: "I reviewed every attachment, understand it will be public, removed personal/confidential data, and did not attach STL, 3MF, G-code, executables, or unrelated archives. / J'ai vérifié chaque pièce jointe, compris qu'elle sera publique, retiré toute donnée personnelle/confidentielle et n'ai joint aucun STL, 3MF, G-code, exécutable ni archive sans rapport."
           required: true
