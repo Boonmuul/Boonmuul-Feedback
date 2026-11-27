@@ -2,14 +2,43 @@ name: "Bug report / Signalement de problème"
 description: "Report a problem with Boonmuul Studio / Signaler un problème avec Boonmuul Studio"
 title: "[Bug] "
 body:
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: "Request type / Type de demande"
+      description: "Choose the same category as in the Boonmuul report / Choisissez la même catégorie que dans le rapport Boonmuul"
+      options:
+        - "Anomaly / bug — Anomalie / bug"
+        - "Improvement — Amélioration"
+        - "Display issue — Problème d'affichage"
+        - "Performance problem — Problème de performance"
+        - "Suggestion"
+        - "Other — Autre"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: criticality
+    attributes:
+      label: "Criticality / importance"
+      description: "Choose the same level as in the Boonmuul report / Choisissez le même niveau que dans le rapport Boonmuul"
+      options:
+        - "Blocking — Bloquant"
+        - "Major — Majeur"
+        - "Medium — Moyen"
+        - "Minor — Mineur"
+        - "Comfort / improvement idea — Confort / idée d'amélioration"
+    validations:
+      required: true
+
   - type: markdown
     attributes:
       value: |
         **Public issue / Issue publique**
 
-        This report and your answers will be visible to everyone. Do not include personal data or attach STL, 3MF, or G-code files. Screenshots are acceptable only after removing personal information and unrelated project details. The optional Boonmuul report ZIP may include the app version, Windows version, CPU, RAM, GPU, selected backend, language, and a screenshot. Review it before attaching it. For confidential diagnostics, use the private channel provided by the Boonmuul team.
+        This report and your answers will be visible to everyone. Do not include personal data or attach STL, 3MF, or G-code files. Screenshots are acceptable only after removing personal information and unrelated project details. The optional Boonmuul report ZIP may include the app version, Windows version, CPU, RAM, GPU, selected backend, language, and a screenshot. Review it before attaching it. The in-app report is saved locally; no data is sent automatically. Its configuration checkbox only controls what is added to the ZIP; it is not consent to publish. If you manually attach the ZIP here, its contents will be public. The report does not add project files, personal paths, or logs, but its screenshot may show filenames or project content. For confidential diagnostics, use the private channel provided by the Boonmuul team.
 
-        Ce signalement et vos réponses seront visibles par tous. N'incluez aucune donnée personnelle et ne joignez aucun fichier STL, 3MF ou G-code. Les captures d'écran sont acceptées uniquement après suppression des informations personnelles et des détails de projet sans rapport. Le ZIP facultatif du rapport Boonmuul peut inclure la version du logiciel, de Windows, le processeur, la mémoire, le GPU, le backend sélectionné, la langue et une capture. Vérifiez-le avant de le joindre. Pour un diagnostic confidentiel, utilisez le canal privé communiqué par l'équipe Boonmuul.
+        Ce signalement et vos réponses seront visibles par tous. N'incluez aucune donnée personnelle et ne joignez aucun fichier STL, 3MF ou G-code. Les captures d'écran sont acceptées uniquement après suppression des informations personnelles et des détails de projet sans rapport. Le ZIP facultatif du rapport Boonmuul peut inclure la version du logiciel, de Windows, le processeur, la mémoire, le GPU, le backend sélectionné, la langue et une capture. Vérifiez-le avant de le joindre. Le rapport de l'application est enregistré localement ; aucune donnée n'est envoyée automatiquement. La case de configuration détermine uniquement les données ajoutées au ZIP ; elle n'autorise pas sa publication. Si vous joignez manuellement le ZIP ici, son contenu sera public. Le rapport n'ajoute pas de fichier de projet, de chemin personnel ni de journal, mais sa capture peut montrer des noms de fichiers ou le contenu d'un projet. Pour un diagnostic confidentiel, utilisez le canal privé communiqué par l'équipe Boonmuul.
 
   - type: input
     id: app_version
