@@ -82,6 +82,15 @@ body:
     validations:
       required: false
 
+  - type: upload
+    id: attachments
+    attributes:
+      label: "Attach sanitized files / Joindre des fichiers expurgés"
+      description: "Optional: screenshots or diagnostic text only (.png, .jpg, .jpeg, .webp, .log, .txt, .json). Public issues make uploaded files visible to everyone. Remove names, email addresses, file paths, tokens, model details, and other personal or confidential data. Never attach STL, 3MF, G-code, executable files, or archives. / Facultatif : captures d'écran ou diagnostics texte uniquement (.png, .jpg, .jpeg, .webp, .log, .txt, .json). Les fichiers joints à une Issue publique seront visibles de tous. Supprimez noms, adresses e-mail, chemins de fichiers, clés d'accès, détails de modèles et toute donnée personnelle ou confidentielle. Ne joignez jamais de STL, 3MF, G-code, exécutable ou archive."
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp,.log,.txt,.json"
+
   - type: checkboxes
     id: privacy_confirmation
     attributes:
