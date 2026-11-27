@@ -1,0 +1,71 @@
+name: "Feature request / Demande d'amélioration"
+description: "Suggest an improvement for Boonmuul Studio / Proposer une amélioration pour Boonmuul Studio"
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public suggestion / Suggestion publique**
+
+        This suggestion and your answers will be visible to everyone. Do not include personal data or attach STL, 3MF, or G-code files. Screenshots are acceptable only after removing personal information and unrelated project details. The optional Boonmuul report ZIP may include app and Windows versions, CPU, RAM, GPU, selected backend, language, and a screenshot. Review it before attaching it. For confidential diagnostics, use the private channel provided by the Boonmuul team.
+
+        Cette suggestion et vos réponses seront visibles par tous. N'incluez aucune donnée personnelle et ne joignez aucun fichier STL, 3MF ou G-code. Les captures d'écran sont acceptées uniquement après suppression des informations personnelles et des détails de projet sans rapport. Le ZIP facultatif du rapport Boonmuul peut inclure les versions de Boonmuul et Windows, le CPU, la RAM, le GPU, le backend sélectionné, la langue et une capture. Vérifiez-le avant de le joindre. Pour un diagnostic confidentiel, utilisez le canal privé communiqué par l'équipe Boonmuul.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "Boonmuul Studio version / Version de Boonmuul Studio"
+      description: "Optional, if known / Facultatif, si vous la connaissez"
+      placeholder: "For example: 0.7.5 / Par exemple : 0.7.5"
+    validations:
+      required: false
+
+  - type: textarea
+    id: current_situation
+    attributes:
+      label: "Current situation or difficulty / Situation actuelle ou difficulté rencontrée"
+      description: "What are you trying to do, and what is difficult or missing? / Que cherchez-vous à faire, et qu'est-ce qui est difficile ou manque ?"
+      placeholder: "Describe the current workflow / Décrivez votre utilisation actuelle"
+    validations:
+      required: true
+
+  - type: textarea
+    id: requested_improvement
+    attributes:
+      label: "Suggested improvement / Amélioration proposée"
+      description: "Describe the change you would like to see / Décrivez le changement souhaité"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_benefit
+    attributes:
+      label: "Expected benefit / Bénéfice attendu"
+      description: "Who would benefit, and how? / À qui cette amélioration serait-elle utile, et pourquoi ?"
+    validations:
+      required: false
+
+  - type: input
+    id: frequency
+    attributes:
+      label: "How often would you use it? / À quelle fréquence l'utiliseriez-vous ?"
+      placeholder: "Daily, weekly, occasionally / Chaque jour, chaque semaine, occasionnellement"
+    validations:
+      required: false
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: "Attach supporting files / Joindre des fichiers utiles"
+      description: "Optional: sanitized screenshots or diagnostic text (.png, .jpg, .jpeg, .webp, .log, .txt, .json), or the official Boonmuul report ZIP only. Uploaded files are public. Review and redact them first. Never attach STL, 3MF, G-code, executables, or unrelated archives. / Facultatif : captures expurgées ou diagnostics texte (.png, .jpg, .jpeg, .webp, .log, .txt, .json), ou uniquement le ZIP officiel du rapport Boonmuul. Les fichiers joints sont publics. Vérifiez-les et expurgez-les avant l'envoi. Ne joignez jamais de STL, 3MF, G-code, exécutable ni archive sans rapport."
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp,.log,.txt,.json,.zip"
+
+  - type: checkboxes
+    id: privacy_confirmation
+    attributes:
+      label: "Privacy check / Vérification de confidentialité"
+      options:
+        - label: "I reviewed every attachment, understand it will be public, removed personal/confidential data, and did not attach STL, 3MF, G-code, executables, or unrelated archives. / J'ai vérifié chaque pièce jointe, compris qu'elle sera publique, retiré toute donnée personnelle/confidentielle et n'ai joint aucun STL, 3MF, G-code, exécutable ni archive sans rapport."
+          required: true
