@@ -23,5 +23,5 @@ Cette page est dédiée aux retours des testeurs : signaler un problème, décri
 Le code source et les installateurs ne sont pas publiés ici. Les retours écrits dans les Issues publiques seront visibles par tous. Merci de ne pas y joindre de fichiers STL, 3MF ou G-code, ni de données personnelles. Pour transmettre un diagnostic confidentiel, utilisez le canal privé prévu à cet effet.
 
 ## Application
+<img width="1920" height="1032" alt="Boonmuul-Studio-V0 7 5" src="https://github.com/user-attachments/assets/95c8686f-ec01-4921-95ab-a43c3cd67763" />
 
-![Boonmuul Studio V0.7.5](images/Boonmuul-Studio-V0.7.5.png)
