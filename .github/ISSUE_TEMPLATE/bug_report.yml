@@ -1,0 +1,91 @@
+name: "Bug report / Signalement de problème"
+description: "Report a problem with Boonmuul Studio / Signaler un problème avec Boonmuul Studio"
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue / Issue publique**
+
+        This report and your answers will be visible to everyone. Do not include personal data or attach STL, 3MF, or G-code files. Screenshots are acceptable only after removing personal information and unrelated project details. For confidential diagnostics, use the private channel provided by the Boonmuul team.
+
+        Ce signalement et vos réponses seront visibles par tous. N'incluez aucune donnée personnelle et ne joignez aucun fichier STL, 3MF ou G-code. Les captures d'écran sont acceptées uniquement après suppression des informations personnelles et des détails de projet sans rapport. Pour un diagnostic confidentiel, utilisez le canal privé communiqué par l'équipe Boonmuul.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "Boonmuul Studio version / Version de Boonmuul Studio"
+      description: "For example: 0.7.5 / Par exemple : 0.7.5"
+      placeholder: "0.7.5"
+    validations:
+      required: true
+
+  - type: input
+    id: windows_version
+    attributes:
+      label: "Windows version / Version de Windows"
+      description: "For example: Windows 11 24H2 / Par exemple : Windows 11 24H2"
+      placeholder: "Windows 11 ..."
+    validations:
+      required: true
+
+  - type: input
+    id: backend
+    attributes:
+      label: "Selected processing mode / Mode de calcul sélectionné"
+      description: "CPU, CUDA, Vulkan, automatic, or unknown / CPU, CUDA, Vulkan, automatique ou inconnu"
+      placeholder: "CUDA / Vulkan / CPU / Automatic / Unknown"
+    validations:
+      required: false
+
+  - type: input
+    id: gpu
+    attributes:
+      label: "GPU model, if known / Modèle du GPU, si connu"
+      placeholder: "For example: NVIDIA GeForce RTX 3060"
+    validations:
+      required: false
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to reproduce / Étapes pour reproduire le problème"
+      description: "List the actions that lead to the problem / Décrivez les actions qui provoquent le problème"
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result / Résultat attendu"
+      placeholder: "What should have happened? / Que devait-il se passer ?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Observed result / Résultat observé"
+      placeholder: "What happened instead? Include the exact error text if available. / Que s'est-il passé ? Ajoutez le texte exact de l'erreur si disponible."
+    validations:
+      required: true
+
+  - type: textarea
+    id: frequency
+    attributes:
+      label: "Frequency and additional context / Fréquence et contexte complémentaire"
+      description: "Does it happen every time or intermittently? / Le problème se produit-il à chaque fois ou de manière intermittente ?"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_confirmation
+    attributes:
+      label: "Privacy check / Vérification de confidentialité"
+      options:
+        - label: "I have not included personal data or attached STL, 3MF, or G-code files. / Je n'ai inclus aucune donnée personnelle et n'ai joint aucun fichier STL, 3MF ou G-code."
+          required: true
